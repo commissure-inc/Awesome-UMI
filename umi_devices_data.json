@@ -3069,31 +3069,31 @@
       "commercialization_stage": "oss_diy",
       "tactile_integration": "vision_based",
       "force_torque_integration": "none",
-      "pose_tracking": "visual_slam",
+      "pose_tracking": "visual_inertial",
       "bimanual": "no",
       "license": "mit",
       "status": "active",
       "confidence": "medium",
-      "last_verified_at": "2026-09-26",
+      "last_verified_at": "2026-12-23",
       "key_innovation": "Wireless handheld gripper that records synchronized wrist video, optical tactile images, contact audio, and proprioception, and moves the same sensing finger onto the robot",
       "sources": [
         {
           "type": "project_page",
           "url": "https://polyumi-vista.github.io",
-          "retrieved_at": "2026-09-26",
+          "retrieved_at": "2026-12-23",
           "title": "PolyUMI project page"
         },
         {
           "type": "paper",
           "url": "https://arxiv.org/abs/2609.29760",
-          "retrieved_at": "2026-09-26",
+          "retrieved_at": "2026-12-23",
           "title": "arXiv:2609.29760"
         },
         {
           "type": "github",
-          "url": "https://github.com/cwoodhayes/PolyUMI",
-          "retrieved_at": "2026-09-26",
-          "title": "cwoodhayes/PolyUMI (MIT)"
+          "url": "https://github.com/PolyUMI-VisTA/PolyUMI-system",
+          "retrieved_at": "2026-12-23",
+          "title": "PolyUMI-VisTA/PolyUMI-system (MIT)"
         }
       ],
       "specs": {
@@ -3103,7 +3103,7 @@
         "main_camera": "GoPro Hero 12 + fisheye, 60 fps, 1920×1080",
         "tactile_sensor": "Optical finger: internal camera through a curved mirror onto a deformable reflective surface (seven VHB layers, aluminium powder, medical-tape seal), 20 fps, 1152×648 MJPEG",
         "audio": "Contact microphone, 16 kHz mono PCM, with live headphone monitoring",
-        "tracking_details": "Project table lists proprioception as SLAM / ArUco for 6-DoF pose and gripper width",
+        "tracking_details": "Monocular-inertial ORB-SLAM3 on the GoPro video and IMU gives the 6-DoF gripper trajectory; ArUco markers on the fingers give gripper width",
         "cost_breakdown": "Sensing finger $235.96 parts; project cost table lists the handheld UMI gripper at $700.27 and the robot end-effector at $742.48",
         "cable_free": true,
         "policy_framework": [
@@ -3119,7 +3119,8 @@
           "J. Edward Colgate",
           "Georgia Chalvatzaki",
           "Matthew L. Elwin"
-        ]
+        ],
+        "award": "Best Device, UMI Arena Workshop at CoRL 2026 (per the project README)"
       },
       "notes": "Equal contribution is Hayes (Northwestern) and Krohn (TU Darmstadt); corresponding author is at TU Darmstadt, so country records the first-listed affiliation. Contact audio is a separate stream from the optical tactile finger. Preprint, not a conference version."
     },
@@ -3761,6 +3762,136 @@
         "origin": "San Francisco, CA"
       },
       "notes": "The blog cites UMI for collection-to-execution correspondence and contrasts S1 with DexUMI: DexUMI preserves the target hand's joint-to-fingertip mapping, while S1 allows more variation in fit. Tactile technology is not named, so tactile_integration is type_unspecified. The wrist-trajectory method is not named, so pose_tracking is null. The millimeter figure is one wrist-frame comparison, not a general error budget. Factory photos in the post are the earlier rigid shell. A second-generation robot hand is mentioned as future work."
+    },
+    {
+      "id": "umi_101",
+      "image_url": "https://raw.githubusercontent.com/walterjansma/umi-101/main/docs/banner.png",
+      "name": "umi-101",
+      "full_name": "umi-101: UMI-style data collection pipeline for the SO-101",
+      "organization": [
+        "Walter Jansma"
+      ],
+      "country": null,
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_multi_finger",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "visual_slam",
+      "bimanual": "no",
+      "license": "apache",
+      "status": "active",
+      "confidence": "medium",
+      "last_verified_at": "2026-12-23",
+      "key_innovation": "Turns the stock SO-101 gripper and its USB wrist camera into a handheld collector with no added sensors or printed parts, and rejects takes the 5-DoF arm could not follow",
+      "sources": [
+        {
+          "type": "github",
+          "url": "https://github.com/walterjansma/umi-101",
+          "retrieved_at": "2026-12-23",
+          "title": "walterjansma/umi-101 (Apache-2.0)"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "endeffector": "Standard SO-101 gripper unscrewed from the arm: one fixed jaw and one hinged jaw. The moving finger is freed from the servo horn, and the servo stays in as the hinge",
+        "main_camera": "The arm's own USB wrist camera at 1280×720",
+        "tracking_details": "Offline monocular SLAM on the wrist video: DROID-W with a Depth Anything 3 depth prior, run on a Modal GPU. No IMU",
+        "metric_scale": "AprilTag sheet printed on A4 and placed in the scene (default), or a learned scale model. Against arm joint readings on 8 takes, the tag sheet was 7% off (median)",
+        "gripper_width_method": "ResNet-18 on the wrist image, on the gripper servo's 0–100 scale; readings are capped at 40, where the moving finger leaves the picture",
+        "reachability_check": "Every take is checked against the kinematics of the 5-DoF arm, and takes it could not follow are rejected",
+        "outputs": [
+          "LeRobot dataset with relative end-effector poses and gripper width"
+        ],
+        "supported_robots": [
+          "SO-101"
+        ],
+        "policy_framework": [
+          "ACT (LeRobot)"
+        ],
+        "robot_free_collection": true,
+        "tested_on": "One arm, one camera, and one table, per the README"
+      },
+      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The README does not state a country."
+    },
+    {
+      "id": "mc_dexhand",
+      "image_url": "https://manual-ai.github.io/MC-dex-hand/media/glove-and-hand.jpg",
+      "name": "MC-DexHand",
+      "full_name": "Democratizing Data-Efficient Robot Learning with Robot-Free Demonstrations",
+      "organization": [
+        "Manual Cognition"
+      ],
+      "country": null,
+      "year_first": 2026,
+      "form_category": "wearable_hand",
+      "form_factor": "wearable_exoskeleton_hand",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "no",
+      "license": "partial_oss",
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-23",
+      "key_innovation": "Self-buildable glove that shares finger linkages and contact surfaces with a matched robot hand, so its eight joint angles map one-to-one to the hand's eight actuated joints",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://manual-ai.github.io/MC-dex-hand/",
+          "retrieved_at": "2026-12-23",
+          "title": "MC-DexHand project page"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/Manual-AI/MC-dex-hand",
+          "retrieved_at": "2026-12-23",
+          "title": "Manual-AI/MC-dex-hand (licenses vary by component)"
+        },
+        {
+          "type": "paper",
+          "url": "https://github.com/Manual-AI/MC-dex-hand/blob/main/docs/paper/mc-dex-hand-neurips2026.pdf",
+          "retrieved_at": "2026-12-23",
+          "title": "NeurIPS 2026 workshop paper (PDF)"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "8th Robot Learning Workshop at NeurIPS 2026",
+        "joints": "Eight finger joint angles, two for each of four groups: thumb, index, middle, and coupled ring and little fingers",
+        "joint_sensing": "Eight Bourns 3382G rotary potentiometers read by an ESP32 Feather",
+        "main_camera": "2 MP USB wrist camera, with the same module and mounting pose on the glove and the robot hand",
+        "tracking_details": "6-DoF wrist pose from a rigidly mounted Meta Quest Touch Plus controller",
+        "cost_usd": 430,
+        "cost_breakdown": "Estimated $80 in glove components plus $350 for the Quest 3S tracking kit, for a single glove. The matched robot hand is not included",
+        "matched_robot_hand": "8 active DoF, driven by eight Feetech HLS3606 servos, with an OpenArm wrist-flange adaptor",
+        "data_processing": "Visible skin is segmented with SAM 2 and recolored to match the black glove, and demonstrations are slowed to the robot's execution speed. No per-demonstration replay on the robot",
+        "policy_framework": [
+          "ACT",
+          "GR00T"
+        ],
+        "evaluation": "With 150 glove demonstrations per task, real-robot success was 80% (ACT) and 75% (GR00T) on Cube in Cup, and 75% and 80% on Egg Carton, over 20 trials each",
+        "robot_free_collection": true,
+        "hardware_assets": [
+          "STEP assemblies",
+          "printable STLs",
+          "bills of materials",
+          "assembly guide",
+          "simulation models"
+        ],
+        "license_details": "Project software PolyForm Noncommercial 1.0.0; glove and hand designs under noncommercial hardware terms; simulation and LeRobot tools Apache-2.0; model packages and Bambu print files CERN-OHL-P-2.0",
+        "key_authors": [
+          "Amir Belder",
+          "Omri Berman",
+          "Roman Rabinovich",
+          "Navot Oz",
+          "Nir Barazida",
+          "Aaron Wetzler"
+        ]
+      },
+      "notes": "Submitted via issue #43 as oss_ecosystem; recorded as oss_diy like the catalog's other self-build open designs. The default hardware and software licenses are noncommercial, hence partial_oss. The release omits the glove firmware source, and the README says a physical setup still needs that firmware, a verified servo-bus driver, and synchronized camera and wrist-pose capture. The sources do not state a country."
     }
   ],
   "datasets": [
