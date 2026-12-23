@@ -7,7 +7,7 @@ This is a working list for catalog review — not published on the live site unt
 | Source paper | [Universal Manipulation Interface (Chi et al., RSS 2024)](https://arxiv.org/abs/2402.10329) |
 | Citation index | [Semantic Scholar](https://www.semanticscholar.org/paper/arXiv:2402.10329) (~564 citing papers, queried 2026-06-18) |
 | Catalog scope | UMI-style handheld and hand/wearable interfaces for tactile and manipulation motion data collection |
-| Last updated | 2026-11-14 |
+| Last updated | 2026-12-23 |
 
 ## Priority legend
 
@@ -115,7 +115,6 @@ These papers reference UMI but are primarily **algorithms, control stacks, or da
 | [GiT (Grounded in Time)](https://kk-stephen.github.io/grounded-in-time/) | 2026 | [2610.04255](https://arxiv.org/abs/2610.04255) | Temporal-grounding dataset and benchmark incl. UMI-style bimanual demos; benchmark, not hardware |
 | [Data Pyramid](https://jasper-aaa.github.io/embodied-data-pyramid/) | 2026 | [2607.24744](https://arxiv.org/abs/2607.24744) | Survey with a UMI-data taxonomy and dataset table; useful source list, not hardware |
 | [FLoRe](https://louis-leee.github.io/FLoRe/) | 2026 | [2610.35862](https://arxiv.org/abs/2610.35862) | Force-reactive policy and hybrid-compliance whole-body controller. Collection reuses two UMI-style grippers (wrist 6-axis F/T, RealSense D405, Vive Tracker 3.0) plus torso and ankle trackers; no standalone device release. Amazon FAR |
-| [Pixel-UMI](https://pixel-robot.com/pixel-umi/) | 2026 | [2611.03647](https://arxiv.org/abs/2611.03647) | Method-centric pipeline that retargets head and gripper sensor demos to whole-body mobile manipulation (environment-aware retargeting, view masking, and DAgger). A wearable is co-designed with the Pixel robot; code is marked not yet released, and there is no standalone device release. CMU |
 
 ## Already in catalog (for reference)
 
@@ -126,6 +125,8 @@ Fast-UMI, MV-UMI, UMI-3D, Cloud-UMI / UMIGen, LEGATO, ViTaMIn, ViTaMIn-B, Touch 
 Added 2026-09-26: PolyUMI, SEED-UMI, iPhUMI, Aero UMI, TwinDEX, Omnibody Hand, FastUMI Pro, Orbbec UMI Finger / UMI Gripper, UME.
 
 Added 2026-09-28: KIWI.
+
+Added 2026-12-23: umi-101, MC-DexHand, Pixel-UMI.
 
 ## Watchlist — not yet in the catalog (2026-09-26)
 
