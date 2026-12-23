@@ -5,7 +5,7 @@
 Universal Manipulation Interface (UMI) style devices let people record manipulation demonstrations without a robot in the loop — handheld grippers and hand or arm wearables — together with the datasets and standards that surround them. Every entry is compiled from public sources (papers, project pages, repositories, product pages) and can be filtered and compared on the [live catalog](https://commissure-inc.github.io/Awesome-UMI/).
 
 <!-- BEGIN SUMMARY -->
-**64** devices · **12** datasets
+**65** devices · **12** datasets
 <!-- END SUMMARY -->
 
 Entries are grouped by device form and ordered oldest first. Each line reads: name, one-line summary, then organization, first public year, and license.
@@ -85,6 +85,7 @@ Entries are grouped by device form and ordered oldest first. Each line reads: na
 - [HiFi-UMI](https://cloud.simpleai.tech/simple-world-lab/hifi-umi/) - Head-mounted offline stereo-inertial SLAM with per-hand marker cubes yields 3 mm end-effector accuracy and natively measured inter-gripper relative pose — Simple AI (Simple World Lab), 2026, proprietary ([paper](https://arxiv.org/abs/2607.25895)).
 - [MC-DexHand](https://manual-ai.github.io/MC-dex-hand/) - Self-buildable glove that shares finger linkages and contact surfaces with a matched robot hand, so its eight joint angles map one-to-one to the hand's eight actuated joints — Manual Cognition, 2026, partially open source ([paper](https://github.com/Manual-AI/MC-dex-hand/blob/main/docs/paper/mc-dex-hand-neurips2026.pdf), [code](https://github.com/Manual-AI/MC-dex-hand)).
 - [Omnibody Hand](https://rewardai.com/blog/OM-1/) - 7-DoF wearable, built on DexCap, that records tactile, proximity, global-shutter in-hand video, and electromagnetic pose at natural human speed — Reward AI, 2026, proprietary.
+- [Pixel-UMI](https://pixel-robot.com/pixel-umi/) - Hand-worn grippers and a depth-equipped VR headset matched to the Pixel robot, with scene reconstruction that turns human demos into collision-aware whole-body trajectories — Carnegie Mellon University, 2026 ([paper](https://arxiv.org/abs/2611.03647)).
 - [PXCap III](https://paxini.com/us/ax/pxcap3) - 1:1 collection-execution isomorphism with PXDex III robotic hand — PaXini Tech, 2026, proprietary.
 - [RealDexUMI](https://research.beingbeyond.com/realdexumi) - Shared dexterous end-effector module with in-hand vision and fingertip tactile sensing; zero-gap collection-to-deployment data via matched observations, contacts, and hand actions — BeingBeyond, 2026, proprietary ([paper](https://arxiv.org/abs/2606.06033)).
 - [S1](https://www.origami-robotics.com/s1) - Soft glove that records 20 encoder joint angles and fingertip and palm pressure, and uses each angle as the position target for the matching robot-hand joint — Origami Robotics, 2026, proprietary.

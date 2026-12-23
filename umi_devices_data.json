@@ -3892,6 +3892,76 @@
         ]
       },
       "notes": "Submitted via issue #43 as oss_ecosystem; recorded as oss_diy like the catalog's other self-build open designs. The default hardware and software licenses are noncommercial, hence partial_oss. The release omits the glove firmware source, and the README says a physical setup still needs that firmware, a verified servo-bus driver, and synchronized camera and wrist-pose capture. The sources do not state a country."
+    },
+    {
+      "id": "pixel_umi",
+      "image_url": "https://arxiv.org/html/2611.03647v1/pixel_umi_robot_pair.png",
+      "name": "Pixel-UMI",
+      "full_name": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations",
+      "organization": [
+        "Carnegie Mellon University"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "wearable_hand",
+      "form_factor": "finger_worn",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-23",
+      "key_innovation": "Hand-worn grippers and a depth-equipped VR headset matched to the Pixel robot, with scene reconstruction that turns human demos into collision-aware whole-body trajectories",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://pixel-robot.com/pixel-umi/",
+          "retrieved_at": "2026-12-23",
+          "title": "Pixel-UMI project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2611.03647",
+          "retrieved_at": "2026-12-23",
+          "title": "arXiv:2611.03647"
+        },
+        {
+          "type": "paper",
+          "url": "https://pixel-robot.com/papers/pixel.pdf",
+          "retrieved_at": "2026-12-23",
+          "title": "Pixel system paper (hardware details)"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2026-11-02",
+        "endeffector": "Human-powered single-DoF pincer gripper, worn with the thumb opposite the index and middle fingers. Finger geometry and wrist-camera placement match the robot gripper",
+        "weight_g": 386,
+        "weight_note": "Per wearable gripper",
+        "cost_note": "The complete wearable system costs under $1,000, per the Pixel system paper",
+        "battery_life": "Approximately 2.5–3 hours untethered",
+        "main_camera": "Arducam B0385 RGB cameras at the head and both wrists",
+        "depth_camera": "Head-mounted Intel RealSense D435, used for offline scene reconstruction",
+        "tracking_details": "Meta Quest 3 headset tracks the head in the world frame, and its controllers track each gripper relative to the head",
+        "gripper_width_method": "Resistive rotary encoder with a 16-bit ADC",
+        "data_processing": "Environment-Aware Retargeting produces collision-aware whole-body trajectories, and Retargeting-Error-Aware Masking reduces reliance on camera views the robot cannot reproduce",
+        "supported_robots": [
+          "Pixel"
+        ],
+        "evaluation": "87.0% average task progress across five tasks. Fold Box and Hang Jacket also used on-policy robot corrections (DAgger)",
+        "robot_free_collection": true,
+        "open_source": "Planned. The project page says \"Open Sourced Soon!\"",
+        "key_authors": [
+          "Jason Jingzhou Liu",
+          "Tony Tao",
+          "Deepak Pathak",
+          "Ruslan Salakhutdinov"
+        ]
+      },
+      "notes": "Submitted via issue #42 with form factor bimanual_imitation_kit; recorded as finger_worn, like HandUMI, because each gripper is worn on the thumb and fingers. The issue's JSON lists MIT, but its text says the release license is not yet specified and nothing has been released, so license is null. The paper's main contribution is the retargeting and learning pipeline; the wearable itself is described in the Pixel system paper."
     }
   ],
   "datasets": [
