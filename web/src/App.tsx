@@ -116,6 +116,8 @@ function datasetScale(row: Record<string, unknown>): string {
   return parts.join(", ") || "—";
 }
 
+const IMAGE_RETRY_DELAYS_MS = [1000, 3000, 8000];
+
 function ProductImage({
   product,
   className,
@@ -126,11 +128,23 @@ function ProductImage({
   alt?: string;
 }) {
   const [failed, setFailed] = useState(false);
+  const [retries, setRetries] = useState(0);
   const url = product.image_url;
 
   useEffect(() => {
     setFailed(false);
+    setRetries(0);
   }, [product.id, url]);
+
+  // Some image hosts drop connections intermittently, so retry before giving up.
+  useEffect(() => {
+    if (!failed || retries >= IMAGE_RETRY_DELAYS_MS.length) return;
+    const timer = window.setTimeout(() => {
+      setRetries(retries + 1);
+      setFailed(false);
+    }, IMAGE_RETRY_DELAYS_MS[retries]);
+    return () => window.clearTimeout(timer);
+  }, [failed, retries, product.id, url]);
 
   const classes = ["product-image", className].filter(Boolean).join(" ");
 
