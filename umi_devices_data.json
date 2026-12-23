@@ -3765,7 +3765,7 @@
     },
     {
       "id": "umi_101",
-      "image_url": "https://raw.githubusercontent.com/walterjansma/umi-101/main/docs/banner.png",
+      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/umi_101.png",
       "name": "umi-101",
       "full_name": "umi-101: UMI-style data collection pipeline for the SO-101",
       "organization": [
@@ -3813,7 +3813,7 @@
         "robot_free_collection": true,
         "tested_on": "One arm, one camera, and one table, per the README"
       },
-      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The README does not state a country."
+      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The thumbnail is cropped and enlarged from docs/banner.png in walterjansma/umi-101 (Apache-2.0). The README does not state a country."
     },
     {
       "id": "mc_dexhand",
