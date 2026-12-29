@@ -167,6 +167,7 @@ const FORM_FACTOR_LABELS: Record<Locale, Record<string, string>> = {
 const FORCE_TORQUE_LABELS: Record<Locale, Record<string, string>> = {
   ja: {
     none: "なし",
+    "3axis_force": "3軸力",
     "6axis_ft": "6軸 F/T",
     contact_microphone: "コンタクトマイク",
     single_axis: "単軸",
@@ -174,6 +175,7 @@ const FORCE_TORQUE_LABELS: Record<Locale, Record<string, string>> = {
   },
   en: {
     none: "None",
+    "3axis_force": "3-axis force",
     "6axis_ft": "6-axis F/T",
     contact_microphone: "Contact microphone",
     single_axis: "Single-axis",

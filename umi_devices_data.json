@@ -44,6 +44,7 @@
       "label": "Force / torque sensor",
       "values": [
         "none",
+        "3axis_force",
         "6axis_ft",
         "contact_microphone",
         "single_axis",
@@ -3962,6 +3963,841 @@
         ]
       },
       "notes": "Submitted via issue #42 with form factor bimanual_imitation_kit; recorded as finger_worn, like HandUMI, because each gripper is worn on the thumb and fingers. The issue's JSON lists MIT, but its text says the release license is not yet specified and nothing has been released, so license is null. The paper's main contribution is the retargeting and learning pipeline; the wearable itself is described in the Pixel system paper."
+    },
+    {
+      "id": "bifrost_umi",
+      "image_url": "https://baai-aether.github.io/BifrostUMI/static/media/figures/hardware-1200.webp",
+      "name": "BifrostUMI",
+      "full_name": "BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation",
+      "organization": [
+        "Beijing Academy of Artificial Intelligence"
+      ],
+      "country": "china",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_parallel_jaw",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Two fisheye handheld grippers plus PICO waist and foot trackers record five whole-body keypoints, so humanoid loco-manipulation demos are collected without the robot",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://baai-aether.github.io/BifrostUMI/",
+          "retrieved_at": "2026-12-30",
+          "title": "BifrostUMI project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2605.03452",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2605.03452"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2026-05-05",
+        "endeffector": "UMI-inspired handheld gripper with a motor-driven rack-and-pinion",
+        "main_camera": "One 144° fisheye camera per gripper",
+        "gripper_width_method": "Magnetic motor encoder",
+        "tracking_details": "PICO 4 headset, controllers, and three body trackers (waist and both feet), streamed through XRoboToolkit. Five keypoints are stored: pelvis, two gripper TCPs, and two feet",
+        "data_processing": "Spatial Keypoint Retargeting runs live during collection, so the operator sees the retargeted humanoid while demonstrating",
+        "supported_robots": [
+          "Unitree G1"
+        ],
+        "evaluation": "Five real-world tasks on a Unitree G1, trained only on robot-free demonstrations",
+        "robot_free_collection": true,
+        "open_source": "Planned. The project page lists the code as \"Soon\"",
+        "key_authors": [
+          "Hongwu Wang",
+          "Chenhao Yu",
+          "Youhao Hu",
+          "Shaqi Luo"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. arXiv:2606.27239 (HumanoidUMI) is the same paper submitted again by accident; its comment says updates stay on 2605.03452. Nothing has been released, so the stage is paper_only and license is null."
+    },
+    {
+      "id": "wt_umi",
+      "image_url": "https://wt-umi.github.io/WTUMI/assets/figures/diagram_v7.png",
+      "name": "WT-UMI",
+      "full_name": "WT-UMI: Tactile-based Whole-Body Manipulation via Force-Supervised Contact-Aware Planning",
+      "organization": [
+        "Georgia Institute of Technology"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "wearable_arm",
+      "form_factor": "wearable_full_arm_chest",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "piezoresistive",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Chest plate, forearm covers, and handheld GripTacs carry thin-film tactile arrays, and the same modules are worn by the demonstrator or mounted on the humanoid",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://wt-umi.github.io/WTUMI/",
+          "retrieved_at": "2026-12-30",
+          "title": "WT-UMI project page"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/wt-umi/WTUMI-Hardware",
+          "retrieved_at": "2026-12-30",
+          "title": "wt-umi/WTUMI-Hardware (CAD, bill of materials, assembly guide)"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2606.13232",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2606.13232"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "CoRL 2026",
+        "components": [
+          "Chest plate",
+          "Forearm covers",
+          "GripTac handheld interfaces with interchangeable end-effectors"
+        ],
+        "tactile_sensor_details": "TouchTronix SensX 187 on the chest, SensX 160 on the palm end-effectors, and custom 16×26 FlexiTac-style sensors on the forearms",
+        "tracking_details": "In human mode a PICO controller on each GripTac tracks the bimanual pose. In teleoperation mode the modules are mounted on the robot and driven from a PICO headset through XRoboToolkit",
+        "modes": [
+          "Human demonstration (no robot)",
+          "Humanoid teleoperation"
+        ],
+        "supported_robots": [
+          "Unitree G1"
+        ],
+        "evaluation": "Five contact-rich tasks covering deformable objects, bulky rigid objects, and human–humanoid collaboration",
+        "robot_free_collection": true,
+        "hardware_assets": [
+          "STEP CAD",
+          "bill of materials",
+          "print settings",
+          "assembly instructions"
+        ],
+        "key_authors": [
+          "Jaehwi Jang",
+          "Zhaoyuan Gu",
+          "Ye Zhao"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. Filed as a wearable arm because the tactile modules are worn on the chest and forearms. The hardware repository has no license file, so license is null. The policy does not use RGB vision, per the paper's limitations. Policy code is marked coming soon."
+    },
+    {
+      "id": "fomi",
+      "image_url": "https://robbyant-research.github.io/FOMI/assets/cover/fomi-mechanism.jpg",
+      "name": "FOMI",
+      "full_name": "FOMI: A Force-Feedback Manipulation Interface for Teaching Contact-Rich Manipulation",
+      "organization": [
+        "The Hong Kong University of Science and Technology",
+        "The University of Hong Kong",
+        "Robbyant",
+        "Southern University of Science and Technology"
+      ],
+      "country": "china",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_multi_finger",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Scissor-shaped handheld gripper whose handles are rigid with the actuation links, so object forces reach the operator's hand directly, with no force sensor or feedback actuator",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://robbyant-research.github.io/FOMI/",
+          "retrieved_at": "2026-12-30",
+          "title": "FOMI project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2610.19839",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2610.19839"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2026-10-14",
+        "endeffector": "Scissor-shaped mechanism with meshed sector gears that keep the two fingers symmetric. Mechanical stops set the width limits",
+        "gripper_opening": "84.9 mm maximum width",
+        "main_camera": "Fisheye RGB camera, with an identical camera on each robot wrist",
+        "gripper_width_method": "Two 14-bit AS5047P magnetic rotary encoders read by an Arduino Nano",
+        "tracking_details": "6-DoF pose tracker, calibrated against a Lighthouse frame",
+        "modes": [
+          "Robot-free collection",
+          "Teleoperation"
+        ],
+        "supported_robots": [
+          "Robotiq 2F-85 on dual-arm platforms, including Flexiv"
+        ],
+        "policy_framework": [
+          "π0.5"
+        ],
+        "evaluation": "Across four contact-rich tasks, about 29% more successful demonstrations per session than the best robot-free baseline and 18% more than the best teleoperation baseline. Policies reach 78.4% average success with 100 robot-free demonstrations per task",
+        "robot_free_collection": true,
+        "open_source": "Planned. The paper says hardware designs, code, and datasets will be released. The repository github.com/robbyant-research/FOMI holds only a README",
+        "key_authors": [
+          "Yishu Shen",
+          "Yiming Luo",
+          "Yinghao Xu"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The fingers pivot on a scissor linkage rather than slide, so this is filed with the other non-parallel handheld grippers. The force feedback is mechanical: no force or tactile signal is recorded. In teleoperation the operator relies on visual feedback only."
+    },
+    {
+      "id": "tacthru_umi",
+      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/tacthru_umi.png",
+      "name": "TacThru-UMI",
+      "full_name": "Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation",
+      "organization": [
+        "Peking University",
+        "Beijing Institute for General Artificial Intelligence"
+      ],
+      "country": "china",
+      "year_first": 2025,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_parallel_jaw",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "vision_based",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "license": "mit",
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "UMI data collector whose fingers are TacThru see-through-skin sensors, giving simultaneous close-up vision and marker-based tactile signals at the fingertips",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://tacthru.yuyang.li/v1/",
+          "retrieved_at": "2026-12-30",
+          "title": "TacThru project page"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/YuyangLee/TacThru",
+          "retrieved_at": "2026-12-30",
+          "title": "YuyangLee/TacThru (MIT)"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2512.09851",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2512.09851"
+        },
+        {
+          "type": "documentation",
+          "url": "https://docs.google.com/document/d/1fpZRiGoxWqLoFs-zxnG4d_d3hy0eHjlLA4nsuEKvCEg/edit?usp=sharing",
+          "retrieved_at": "2026-12-30",
+          "title": "Hardware guide"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "IEEE Robotics and Automation Letters (RA-L)",
+        "endeffector": "UMI design with the standard fingers replaced by TacThru sensors on extended linkages",
+        "tactile_sensor_name": "TacThru",
+        "tactile_sensor_details": "See-through-skin sensor with a fully transparent elastomer, persistent illumination, and keyline markers. Streams over USB; the pipeline runs at 30 FPS, and the sensor supports 120 Hz with marker tracking",
+        "tracking_details": "HTC Vive Tracker, replacing UMI's SLAM-based pose tracking",
+        "data_format": "Zarr, synchronized to wrist-camera timestamps",
+        "homologous_end_effector": "Low-cost robot gripper that mirrors the collector's body and TacThru fingers, driven by an Inspire LAS30-021D servo-electric cylinder (about $280)",
+        "policy_framework": [
+          "Diffusion Policy (Transformer)"
+        ],
+        "evaluation": "85.5% average success on five real-world tasks, against 66.3% for a tactile baseline and 55.4% for a vision-only baseline",
+        "robot_free_collection": true,
+        "hardware_assets": [
+          "STEP assembly of the TacThru-UMI gripper",
+          "sensor model",
+          "hardware guide"
+        ],
+        "datasets_public": [
+          "https://huggingface.co/datasets/aidenli/tacthru_umi_tasks"
+        ],
+        "key_authors": [
+          "Yuyang Li",
+          "Yinghan Chen",
+          "Tengyu Liu",
+          "Siyuan Huang",
+          "Yixin Zhu"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The paper's main contribution is the TacThru sensor; the entry covers the TacThru-UMI data collector built around it. The thumbnail is cropped and downscaled from assets/umi_asm.png in YuyangLee/TacThru (MIT). The repository README also lists authors from the State Key Lab of General Artificial Intelligence, PKU-Wuhan Institute for Artificial Intelligence, and the University of Cambridge."
+    },
+    {
+      "id": "n0_tacumi",
+      "image_url": "https://arxiv.org/html/2608.29601v2/TacUMI.png",
+      "name": "N0-TacUMI",
+      "full_name": "N0-Foundation: Towards the Age of Tactile Intelligence",
+      "organization": [
+        "NeoteAI",
+        "Fudan University"
+      ],
+      "country": "china",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_parallel_jaw",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "vision_based",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "license": null,
+      "status": "active",
+      "confidence": "medium",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Handheld parallel gripper with two vision-based tactile sensors whose streams and conventions match five instrumented robot platforms; it contributes 57% of NeoData's trajectories",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://research.neoteai.com/n0-foundation/",
+          "retrieved_at": "2026-12-30",
+          "title": "N0-Foundation project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2608.29601",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2608.29601"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/neoteai/N0-Foundation",
+          "retrieved_at": "2026-12-30",
+          "title": "neoteai/N0-Foundation (dataset loaders, NeoForce, NeoSim)"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv technical report, submitted 2026-08-30",
+        "endeffector": "Parallel gripper with a rack-and-pinion transmission",
+        "main_camera": "160° fisheye wrist camera",
+        "tactile_sensor_details": "Two camera-based tactile sensors: a wear-resistant glass panel, an elastic textured sensing layer, and an embedded RGB camera",
+        "tracking_details": "Infrared tracker with base stations, giving a low-drift 6-DoF pose in a global tracking frame",
+        "gripper_width_method": "Magnetic encoder on the rack-and-pinion",
+        "frame_rate_fps": 30,
+        "data_streams": [
+          "wrist image",
+          "left and right tactile images",
+          "gripper aperture",
+          "relative end-effector motion"
+        ],
+        "named_dataset": "NeoData (more than 30,000 hours across six embodiments); OpenNeoData is the 5,000-hour open subset",
+        "datasets_public": [
+          "https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData"
+        ],
+        "robot_free_collection": true
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The device is one part of the N0-Foundation report, which also covers the dataset, the NeoForce representation, and benchmarks. Only the dataset and code are released, not the device design, so the stage is paper_only and license is null. The paper lists its authors as the NeoteAI Team and the Fudan TEAI Team."
+    },
+    {
+      "id": "pantact",
+      "image_url": "https://pantact.github.io/img/hardware.jpg",
+      "name": "PanTact",
+      "full_name": "PanTact: Teaching Whole-Body Dexterity with a Wearable Contact Interface",
+      "organization": [
+        "Stanford University",
+        "Amazon FAR",
+        "Carnegie Mellon University"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "wearable_arm",
+      "form_factor": "wearable_full_arm",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "piezoresistive",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Snap-together FSR contact patches worn on the forearms and knees record where and when the body touches the scene, alongside bimanual UMI grippers and egocentric vision",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://pantact.github.io/",
+          "retrieved_at": "2026-12-30",
+          "title": "PanTact project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2610.12558",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2610.12558"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2026-10-08",
+        "components": [
+          "Modular contact patches (shown on the forearms and knees)",
+          "Bimanual UMI grippers",
+          "Head-mounted stereo camera"
+        ],
+        "contact_sensing": "Each 44×44 mm module carries one force-sensitive resistor. A custom 50×50 mm PCB streams up to 16 channels at 1 kHz over a daisy-chained RS-485 bus or USB. Contact is binarized against a per-channel adaptive baseline",
+        "mechanical_design": "Press-fit magnetic connectors join modules into patches of any shape. Strap connectors secure a patch to the body, and tracker connectors mount an HTC Vive tracker",
+        "main_camera": "Head-mounted ZED X Mini stereo camera and two ZED X One S fisheye wrist cameras at 60 fps",
+        "tracking_details": "HTC Vive trackers on the head, both wrists, and each patch, at 250 Hz",
+        "gripper_width_method": "Gripper widths logged at 1 kHz",
+        "supported_robots": [
+          "Unitree G1"
+        ],
+        "evaluation": "Deployed on a Unitree G1 with no body contact sensors: body support, pushing, sweeping, and load-sharing",
+        "robot_free_collection": true,
+        "key_authors": [
+          "Xiaomeng Xu",
+          "Han Zhang",
+          "Shuran Song",
+          "Guanya Shi"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The grippers and head camera follow the catalogued HoMMI; the new hardware is the wearable contact patch, so this is filed as a wearable arm. No hardware files or license are published."
+    },
+    {
+      "id": "egomi",
+      "image_url": "https://egocentric-manipulation-interface.github.io/data/egomi_device.png",
+      "name": "EgoMI",
+      "full_name": "EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations",
+      "organization": [
+        "UC Berkeley",
+        "xdof.ai"
+      ],
+      "country": "us",
+      "year_first": 2025,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_parallel_jaw",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Quest 3S controllers carry real robot grippers on a flange mount, driven by the triggers, while a head-mounted camera records the operator's active viewpoint",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://egocentric-manipulation-interface.github.io/",
+          "retrieved_at": "2026-12-30",
+          "title": "EgoMI project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2511.00153",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2511.00153"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2025-10-31",
+        "endeffector": "Off-the-shelf robot gripper (Robotiq 2F-85 in the paper) on a standard flange mount, actuated drive-by-wire from the controller trigger",
+        "main_camera": "ZED 2i mounted above the headset, plus a wrist camera on each controller",
+        "tracking_details": "Meta Quest 3S headset tracks the head and both hand controllers in 6-DoF",
+        "data_streams": [
+          "head pose",
+          "hand trajectories",
+          "gripper action",
+          "egocentric video",
+          "wrist video"
+        ],
+        "data_processing": "SPARKS, a training-free keyframe selection that gives the policy spatial memory under fast head motion",
+        "supported_robots": [
+          "Rainbow Robotics RBY1 with a 6-DoF arm as the neck"
+        ],
+        "robot_free_collection": true,
+        "open_source": "The paper lists a release of code and hardware designs among its contributions; the project page links only the paper",
+        "key_authors": [
+          "Justin Yu",
+          "Yide Shentu",
+          "Philipp Wu",
+          "Ken Goldberg",
+          "Pieter Abbeel"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The operator holds real robot grippers rather than a passive replica. No gaze tracking: operators align a fixed reticle in the passthrough view with the target. No released files were found, so the stage is paper_only and license is null."
+    },
+    {
+      "id": "openjaws",
+      "image_url": "https://open-jaws.github.io/static/images/system_overview.png",
+      "name": "OpenJaws",
+      "full_name": "OpenJaws: An Open Hardware UMI Framework with Stereo Localization for Generalist Manipulation",
+      "organization": [
+        "NVIDIA"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_multi_finger",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "visual_slam",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Global-shutter fisheye stereo camera recovers metric trajectories from vision alone, and the same 3D-printed gripper bolts onto ISO 9409-1-50-4-M6 robot flanges for deployment",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://open-jaws.github.io/",
+          "retrieved_at": "2026-12-30",
+          "title": "OpenJaws project page"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2610.36598",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2610.36598"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2026-10-27",
+        "endeffector": "Two-finger revolute gripper with one actuated side. Deformable TPU fingers follow the Grasp EveryThing (GET) design without its tactile hardware",
+        "gripper_actuator": "Dynamixel XC430-W150-T, toggled by a button on the handle",
+        "compute": "Arduino OpenRB 150 with an MKR IMU shield; no custom PCB",
+        "main_camera": "Commodity global-shutter fisheye stereo camera on the wrist",
+        "tracking_details": "Stereo localization on the rectified pair, with metric scale from the calibrated baseline. No IMU or external infrastructure is needed",
+        "pose_accuracy": "2.9 mm translational ATE with stereo localization on UMI-Loc-Bench-v1",
+        "base_interface": "ISO 9409-1-50-4-M6 flange",
+        "cost_usd": 400,
+        "cost_note": "Approximate bill-of-materials cost for a single gripper",
+        "supported_robots": [
+          "UR10",
+          "YAM (with an adapter)"
+        ],
+        "dataset": "UMI-Loc-Bench-v1: 90 demonstrations across nine tasks, for localization accuracy",
+        "robot_free_collection": true,
+        "open_source": "Planned. The paper and README state Apache 2.0 for hardware, software, and data; the project page marks code, hardware, and dataset as coming soon",
+        "key_authors": [
+          "Adithyavairavan Murali",
+          "Yash Oza",
+          "Karanbir Chahal",
+          "Stan Birchfield"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The jaw pivots rather than slides, so this is filed with the other non-parallel handheld grippers. Apache 2.0 is announced but nothing is released yet, so the stage is paper_only and license is null. The repository github.com/adithyamurali/OpenJaws is a placeholder and is not listed as a source until it is populated."
+    },
+    {
+      "id": "dexport",
+      "image_url": "https://arxiv.org/html/2610.32969v1/hardware.png",
+      "name": "DexPort",
+      "full_name": "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection",
+      "organization": [
+        "Amazon FAR",
+        "Stanford University",
+        "UC San Diego"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_multi_finger",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "vr_controller_tracker",
+      "bimanual": "yes",
+      "license": "apache",
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "The operator carries the real 20-DoF robot hand on a Quest 2 handle and triggers finger skills, so demos record commanded joint targets with no hand embodiment gap",
+      "sources": [
+        {
+          "type": "github",
+          "url": "https://github.com/amazon-far/dexport",
+          "retrieved_at": "2026-12-30",
+          "title": "amazon-far/dexport (Apache-2.0)"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2610.32969",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2610.32969"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "arXiv preprint, submitted 2026-10-23",
+        "endeffector": "Five-fingered, 20-DoF Wuji robot hand (flanges for Wuji 1 and Wuji 2)",
+        "main_camera": "Wide-angle fisheye camera, rigidly mounted to the hand",
+        "tracking_details": "Meta Quest 2 controller, with its battery cover extended into the collection handle",
+        "weight_g": 955,
+        "weight_note": "Complete hand-held assembly; the non-hand hardware is 220 g",
+        "interface": "Controller inputs start and stop episodes, pick hand or screw mode, and adjust thumb, grasp, and screwing skills, so the operator does not drive each joint",
+        "recorded_streams": [
+          "wrist pose",
+          "commanded joint targets",
+          "measured joint states",
+          "fisheye video"
+        ],
+        "supported_robots": [
+          "Tianji Marvin (bimanual, two 7-DoF arms)"
+        ],
+        "policy_framework": [
+          "Diffusion policy"
+        ],
+        "evaluation": "Over 2,500 demonstrations across four tasks. Training on recorded commands rather than measured states raises success from 11% to 64%; adding in-the-wild data raises it from 36% to 78%",
+        "robot_free_collection": true,
+        "hardware_assets": [
+          "Printable STLs (handle, camera mounts, strap bracket)",
+          "bill of materials (CSV)"
+        ],
+        "key_authors": [
+          "Amber Xie",
+          "Jiawei Fu",
+          "Guanya Shi",
+          "Haozhi Qi"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. A robot hand held by the operator, not a wearable, so it is filed with the handheld multi-finger devices. No robot arm is needed while collecting, but the Wuji hand is. The project page given in the paper (amberxie88.github.io/dexport) returned 404 on 2026-12-30, so it is not listed as a source."
+    },
+    {
+      "id": "specialist",
+      "image_url": "https://specialist-ai.github.io/specialist-docs/manuals/handheld/cover.png",
+      "name": "Specialist",
+      "full_name": "Specialist: Yet Another Universal Manipulator Interface",
+      "organization": [
+        "UC Berkeley"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_multi_finger",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "visual_inertial",
+      "bimanual": "yes",
+      "license": "mit",
+      "status": "active",
+      "confidence": "medium",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Printed handheld gripper whose only electronics are an Insta360 X3: no computer, cable, or tracker while collecting, and printed AprilTags give metric 6-DoF trajectories offline",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://specialist-ai.github.io/",
+          "retrieved_at": "2026-12-30",
+          "title": "Specialist project page"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/specialist-ai/specialist",
+          "retrieved_at": "2026-12-30",
+          "title": "specialist-ai/specialist (MIT)"
+        },
+        {
+          "type": "documentation",
+          "url": "https://specialist-ai.github.io/specialist-docs/",
+          "retrieved_at": "2026-12-30",
+          "title": "Assembly manuals and bill of materials (release 2026.11.06)"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "endeffector": "Six printed parts with TPU fingertips, closed by the operator's fingers against a compression spring",
+        "main_camera": "Insta360 X3 (two back-to-back fisheye lenses, IMU, and audio), which stores up to 4 hours of recording",
+        "tracking_details": "Offline GTSAM factor graph fusing each lens's visual odometry, IMU preintegration, and AprilTag corner reprojection. A wall or ceiling anchor tag fixes the world frame and the metric scale",
+        "gripper_width_method": "AprilTags on the gripper body, solved as finger joint angles",
+        "cost_usd": 320,
+        "cost_note": "Per handheld gripper, per the project page",
+        "homologous_end_effector": "Actuated gripper (Feetech STS3215 servo) that shares the fingers and camera position, so policies run without retargeting",
+        "outputs": [
+          "Rerun recordings with 360×360 images and 100 Hz state"
+        ],
+        "robot_free_collection": true,
+        "hardware_assets": [
+          "Assembly manuals (PDF)",
+          "bill of materials",
+          "STEP files",
+          "Onshape CAD",
+          "MakerWorld print plates"
+        ],
+        "limitations": "The gripper records finger position but not force. Offline reconstruction runs at near real time, and at deployment the camera adds about 150 ms of latency"
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. There is no paper yet: the entry rests on the project page, the documentation site, and the code repository. The MIT license is the code repository's; the documentation does not state a license for the CAD and print files. The fingers are tracked as joint angles, so this is filed with the other non-parallel handheld grippers."
+    },
+    {
+      "id": "umi_live",
+      "image_url": "https://umi-live.github.io/static/images/exploded-view.png",
+      "name": "UMI-Live",
+      "full_name": "UMI-Live for In-The-Wild Bimanual Robotics Data Collection",
+      "organization": [
+        "Yale University",
+        "Carnegie Mellon University",
+        "AfterQuery",
+        "University of Pennsylvania",
+        "Harvard University"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_parallel_jaw",
+      "commercialization_stage": "oss_diy",
+      "tactile_integration": "none",
+      "force_torque_integration": "none",
+      "pose_tracking": "lidar_inertial",
+      "bimanual": "yes",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Self-contained bimanual UMI: each gripper carries a camera, a LiDAR with IMU, a Raspberry Pi 5, and a battery, so it needs no external tracker or scene calibration",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://umi-live.github.io/",
+          "retrieved_at": "2026-12-30",
+          "title": "UMI-Live project page"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/AfterQuery-Research/umi-live",
+          "retrieved_at": "2026-12-30",
+          "title": "AfterQuery-Research/umi-live"
+        },
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2610.39385",
+          "retrieved_at": "2026-12-30",
+          "title": "arXiv:2610.39385"
+        },
+        {
+          "type": "documentation",
+          "url": "https://umi-live.github.io/hardware.html",
+          "retrieved_at": "2026-12-30",
+          "title": "Hardware reproduction guide"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "CoRL 2026 UMI Arena Workshop",
+        "endeffector": "UMI trigger mechanism with bearing-supported pivots, sector gears, and racks on a linear guide. Fingers are a rigid PLA+ base with a thin TPU contact layer",
+        "main_camera": "Global-shutter fisheye USB camera (AR0234) at 800×600 and 30 fps",
+        "pose_tracking_sensor": "RoboSense Airy LiDAR with an integrated IMU",
+        "tracking_details": "LiDAR-inertial SLAM (GLIM) on a processing server reconstructs each gripper's motion. The teleoperation setup uses Vive trackers and base stations in its place",
+        "gripper_width_method": "ArUco tags on the moving finger mounts",
+        "compute": "Raspberry Pi 5 on each gripper, with an LCD and record buttons",
+        "power": "Removable battery module",
+        "data_format": [
+          "LeRobot"
+        ],
+        "supported_robots": [
+          "I2RT YAM (dual-arm)"
+        ],
+        "policy_framework": [
+          "π0.5",
+          "MolmoAct2"
+        ],
+        "evaluation": "Six-orange placement on dual YAM arms: π0.5 reached 10/10 and MolmoAct2 8/10 with mixed UMI and teleoperation data",
+        "datasets_public": [
+          "https://huggingface.co/datasets/brandonyang/umi-live-dataset"
+        ],
+        "robot_free_collection": true,
+        "hardware_assets": [
+          "STL and STEP files",
+          "parts spreadsheet",
+          "print settings",
+          "assembly guide"
+        ],
+        "key_authors": [
+          "Govind Velamoor",
+          "Adrian Lin",
+          "Brandon Y. Yang",
+          "Amish Sethi"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The hardware files are shared through Google Drive and the code repository has no license file, so license is null even though the paper calls the system open source. The released dataset (3,255 episodes, about 39.7 hours) stays on the dataset candidate list."
+    },
+    {
+      "id": "eucalyptus",
+      "image_url": "https://rai-inst.com/wp-content/uploads/2026/10/Screenshot-2026-10-28-at-10.36.38-AM-1024x573.png",
+      "name": "Eucalyptus",
+      "full_name": "Eucalyptus: A High-Fidelity Multimodal UMI",
+      "organization": [
+        "RAI Institute"
+      ],
+      "country": "us",
+      "year_first": 2026,
+      "form_category": "handheld_gripper",
+      "form_factor": "handheld_parallel_jaw",
+      "commercialization_stage": "paper_only",
+      "tactile_integration": "none",
+      "force_torque_integration": "3axis_force",
+      "pose_tracking": "visual_inertial",
+      "license": null,
+      "status": "active",
+      "confidence": "high",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Hardened UMI redesign for sustained collection: a machined six-bar linkage with no measurable backlash, encoder-measured width, a triaxial load cell under each finger, and a dedicated tracking camera",
+      "sources": [
+        {
+          "type": "project_page",
+          "url": "https://rai-inst.com/resources/workshop/eucalyptus-a-high-fidelity-multimodal-umi/",
+          "retrieved_at": "2026-12-30",
+          "title": "RAI Institute resource page"
+        },
+        {
+          "type": "paper",
+          "url": "https://rai-inst.com/wp-content/uploads/2026/10/Eucalyptus_CoRL_WorkShop_Updated.pdf",
+          "retrieved_at": "2026-12-30",
+          "title": "Workshop paper (PDF)"
+        }
+      ],
+      "specs": {
+        "year_latest": 2026,
+        "venue": "UMI Arena Workshop at CoRL 2026",
+        "endeffector": "Machined aluminum six-bar linkage coupling the trigger to two Fin Ray-style fingers",
+        "jaw_travel_mm": 107,
+        "weight_g": 975,
+        "main_camera": "Faux-Pro: IDS GV-58C1LE Rev.2 board camera with a Sunex DSL218A fisheye lens (up to 180° field of view, 1936×1096, up to 59.8 Hz), 55 g",
+        "gripper_width_method": "MA600 magnetic angle sensor on the linkage, calibrated per device to gripper width",
+        "force_sensor": "Forsentek F3P triaxial load cell at the base of each finger; together they give a 5-axis wrench",
+        "pose_tracking_sensor": "Xvisio DS80 visual-inertial tracking camera, pitched about 45° upward",
+        "data_modalities": [
+          "rgb",
+          "gripper_width",
+          "finger_forces",
+          "6dof_pose"
+        ],
+        "throughput": "Five collectors with four devices gathered more than 18,000 demonstrations across three tasks; one collector peaked above 700 episodes per day",
+        "robot_free_collection": true,
+        "key_authors": [
+          "Igor Fala",
+          "Zubin Kremer Guha",
+          "Peter Whitney",
+          "David Watkins"
+        ]
+      },
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. A separate device from the catalogued Koala: Eucalyptus is a two-finger UMI redesign, and Koala is a multi-finger gripper. Finger forces come from two 3-axis load cells, recorded with the new value 3axis_force. No design files are published."
     }
   ],
   "datasets": [

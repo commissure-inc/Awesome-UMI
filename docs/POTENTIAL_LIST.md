@@ -7,7 +7,7 @@ This is a working list for catalog review — not published on the live site unt
 | Source paper | [Universal Manipulation Interface (Chi et al., RSS 2024)](https://arxiv.org/abs/2402.10329) |
 | Citation index | [Semantic Scholar](https://www.semanticscholar.org/paper/arXiv:2402.10329) (~564 citing papers, queried 2026-06-18) |
 | Catalog scope | UMI-style handheld and hand/wearable interfaces for tactile and manipulation motion data collection |
-| Last updated | 2026-12-23 |
+| Last updated | 2026-12-30 |
 
 ## Priority legend
 
@@ -20,26 +20,16 @@ This is a working list for catalog review — not published on the live site unt
 
 ## P1 — UMI lineage / extensions
 
+Reviewed against primary sources on 2026-12-30. Twelve rows were promoted to the catalog (see "Already in catalog" below). The six rows left here were checked and not added; each note gives the reason.
+
 | Name | Year | arXiv | Notes |
 |------|------|-------|-------|
-| [BifrostUMI](https://baai-aether.github.io/BifrostUMI/) | 2026 | [2605.03452](https://arxiv.org/abs/2605.03452) | Robot-free demos → humanoid whole-body manipulation (Pico 4 waist and foot trackers plus two fisheye UMI-style grippers). The [HumanoidUMI](https://baai-aether.github.io/HumanoidUMI/) page and [2606.27239](https://arxiv.org/abs/2606.27239) are this paper, submitted again by accident; further updates stay on 2605.03452. BAAI |
-| Mobile UMI | 2026 | [2605.20894](https://arxiv.org/abs/2605.20894) | Mobile base + wrist/body cameras; decoupled kinematics |
-| WT-UMI | 2026 | [2606.13232](https://arxiv.org/abs/2606.13232) | Tactile-based whole-body manipulation |
-| UMI-Underwater | 2026 | [2603.27012](https://arxiv.org/abs/2603.27012) | Underwater manipulation without underwater teleop |
-| Humanoid Manipulation Interface | 2026 | [2602.06643](https://arxiv.org/abs/2602.06643) | Robot-free humanoid whole-body demonstrations |
-| EgoGuide | 2026 | [2606.14665](https://arxiv.org/abs/2606.14665) | Synchronized wrist + head cameras for UMI-style collection |
-| [FOMI](https://robbyant-research.github.io/FOMI/) | 2026 | [2610.19839](https://arxiv.org/abs/2610.19839) | Bimanual handheld UMI with scissor-linkage mechanical force feedback (no force sensors); also usable for teleop. HKUST / HKU / Robbyant |
-| [TacThru-UMI](https://tacthru.yuyang.li/) | 2025 | [2512.09851](https://arxiv.org/abs/2512.09851) | See-through-skin (STS) sensor for simultaneous visual + tactile perception on a UMI gripper. PKU / BIGAI, RA-L |
-| [N0-TacUMI](https://research.neoteai.com/n0-foundation/) | 2026 | [2608.29601](https://arxiv.org/abs/2608.29601) | Handheld parallel gripper: 160° fisheye wrist camera + two vision-based tactile sensors, low-drift IR 6-DoF tracking, magnetic aperture sensing. NeoteAI / Fudan; part of N0-Foundation |
-| [HALOMI](https://halomi-humanoid.github.io/) | 2026 | [2606.18772](https://arxiv.org/abs/2606.18772) | UMI + egocentric sensing: head + hand tracking and active ego view for humanoid loco-manipulation (Unitree G1). SJTU HIROL Lab |
-| [PanTact](https://pantact.github.io/) | 2026 | [2610.12558](https://arxiv.org/abs/2610.12558) | Bimanual UMI grippers + egocentric vision + wearable body contact patches for humanoid whole-body dexterity. Stanford / Amazon FAR / CMU |
-| [EgoMI](https://egocentric-manipulation-interface.github.io/) | 2025 | [2511.00153](https://arxiv.org/abs/2511.00153) | Quest 3S headset with head camera plus controller-mounted wrist cameras and robot flange mounts; active vision + whole-body data for semi-humanoids. UC Berkeley / xdof.ai |
-| [OpenJaws](https://open-jaws.github.io/) | 2026 | [2610.36598](https://arxiv.org/abs/2610.36598) | Open-hardware UMI: modular 3D-printed gripper, ISO 9409-1-50-4-M6 flange, and a global-shutter fisheye stereo camera for metric self-localization; the same gripper bolts on for deployment. Apache-2.0 claimed; code, hardware, and data are still marked coming soon. NVIDIA |
-| [DexPort](https://amberxie88.github.io/dexport/) | 2026 | [2610.32969](https://arxiv.org/abs/2610.32969) | Handheld 20-DoF Wuji hand plus fisheye camera on a Quest 2 controller; the same hand–camera module is used for collection and deployment, and commanded joint targets are recorded. Explicit UMI / DexUMI lineage, separate from the catalogued SEED-UMI exoskeleton. Code and printable parts: [amazon-far/dexport](https://github.com/amazon-far/dexport). Amazon FAR / Stanford / UCSD |
-| [Specialist](https://specialist-ai.github.io/) | 2026 | — | Open handheld UMI: finger-driven gripper with an Insta360 X3 (dual fisheye, IMU, and audio) and printed AprilTag anchors; offline reconstruction yields a metric 6-DoF trajectory and gripper opening, and a matched actuated gripper shares the fingers and camera pose so policies deploy without retargeting. No computer, cable, or external tracker while collecting ($320, 315 g). Paper marked coming soon. Code: [specialist-ai/specialist](https://github.com/specialist-ai/specialist). UC Berkeley |
-| [Soft YUBI](https://lute-corp.github.io/soft-yubi-site/) | 2026 | [2611.03779](https://arxiv.org/abs/2611.03779) | Battery-powered YUBI handheld whose soft TPU fingers are about 1.5× longer, open to 90°, match the robot gripper, and deform under load as a visual force proxy. Quest 3S pose, wrist camera, optional neck-mounted top camera, and a portable power station (no base station). About 99.7 h, 51,000+ episodes, 53 objects. Hardware repo and dataset use the PolyForm Noncommercial license. Distinct from the catalogued YUBI. Lute, UMI Arena @ CoRL 2026 |
-| [UMI-Live](https://umi-live.github.io/) | 2026 | [2610.39385](https://arxiv.org/abs/2610.39385) | Self-contained bimanual UMI: each gripper integrates a camera, LiDAR–inertial SLAM, onboard compute, and power, with no external tracker or scene calibration. Releases about 39.7 h / 3,255 episodes (orange placement, pouring, towel folding) as LeRobot. Yale / CMU / AfterQuery / UPenn / Harvard, UMI Arena @ CoRL 2026 |
-| [Eucalyptus](https://rai-inst.com/resources/workshop/eucalyptus-a-high-fidelity-multimodal-umi/) | 2026 | — | Backlash-free UMI redesign for sustained collection: wide-FOV RGB, encoder-measured gripper width, two off-the-shelf 3-DoF fingertip force sensors, and an Xvisio DS80 for 6-DoF pose. The workshop paper reports more than 18,000 demonstrations across three tasks. Distinct from the catalogued Koala gripper. RAI Institute, UMI Arena @ CoRL 2026 |
+| Mobile UMI | 2026 | [2605.20894](https://arxiv.org/abs/2605.20894) | Not added. A chest camera on a sport harness and a 3D-printed parallel-jaw gripper, each with an Orbbec Gemini 2L (RGB and IMU), and ArUco markers on the fingertips for gripper width. The paper is the only public source (no project page, code, or hardware files), and its main contributions are chest-relative action labels and a latency-aware executor. Revisit if the hardware is released |
+| [UMI-Underwater](https://umi-under-water.github.io/) | 2026 | [2603.27012](https://arxiv.org/abs/2603.27012) | Not added: mainly a policy paper (RSS 2026). Underwater data is collected autonomously by the robot. The handheld part, UMI-Aquatic, is a UMI gripper with an iPhone camera mount and AprilTags, used on land (800 demonstrations) to label grasp affordances. The [repository](https://github.com/umi-under-water/UMI_underwater) is MIT code with no hardware files. Stanford |
+| [HuMI](https://humanoid-manipulation-interface.github.io/) (Humanoid Manipulation Interface) | 2026 | [2602.06643](https://arxiv.org/abs/2602.06643) | Not added: reuses stock UMI grippers (GoPro, ArUco width tracking) with a top cover modified to hold an HTC Vive Ultimate Tracker, plus trackers on the waist and feet. The contribution is the online IK preview and the hierarchical policy and controller, not a new collection device |
+| [EgoGuide](https://silicx.github.io/EgoGuide/) | 2026 | [2606.14665](https://arxiv.org/abs/2606.14665) | Not added yet. EgoGuide-UMI is built on the catalogued exUMI (rotary width sensor, Raspberry Pi, board-level fisheye camera, Quest controller for wrist pose) and adds a Quest headset for the head view and AR coverage guidance. The new parts are the online guidance and the gated residual policy. Code and the assembly guide are marked "coming later"; revisit when they are out. SJTU / Shanghai Innovation Institute / BIGAI |
+| [HALOMI](https://halomi-humanoid.github.io/) | 2026 | [2606.18772](https://arxiv.org/abs/2606.18772) | Not added: collection uses two AgileX Pika Sense grippers (already catalogued) and a helmet with a RealSense D435i and an HTC Vive Tracker 3.0 under Lighthouse base stations. The contribution is the manifold-constrained controller and ego-view alignment for a Unitree G1 with an active neck. SJTU HIROL Lab |
+| [Soft YUBI](https://lute-corp.github.io/soft-yubi-site/) | 2026 | [2611.03779](https://arxiv.org/abs/2611.03779) | Not added as a separate device. It is the catalogued YUBI stack (Quest pose tracking, aperture encoders, recording software) with soft TPU fingertips about 1.5× longer that open to 90°, a Quest 3S worn around the neck with a top camera, and a portable power station. The hardware release in [lute-corp/soft-yubi](https://github.com/lute-corp/soft-yubi) is two fingertip STEP files (PolyForm Noncommercial). It could be noted as a variant on the YUBI entry instead. The dataset row below stays. Lute, UMI Arena @ CoRL 2026 |
 
 ## P2 — Wearable / exoskeleton / tactile interfaces
 
@@ -120,13 +110,17 @@ These papers reference UMI but are primarily **algorithms, control stacks, or da
 
 UMI-citing hardware papers **already listed** in `umi_devices_data.json` include:
 
-Fast-UMI, MV-UMI, UMI-3D, Cloud-UMI / UMIGen, LEGATO, ViTaMIn, ViTaMIn-B, Touch in the Wild, FlexiTac, TacUMI, exUMI, TAMEn, FreeTacMan, ForceMimic, DexCap, DexUMI, RealDexUMI, DEXOP, AirExo, AirExo-2, DexWild, YUBI, DEX-Mouse, Exo-ViHa, OmniUMI, ActiveUMI, HoMMI, ManiWAV, XRZero-G0, UMI-FT, RoboPocket, DexViTac, DexEXO, ART-Glove, Koala, Grabette, and related commercial kits (DAS, Pika Sense, etc.).
+Fast-UMI, MV-UMI, UMI-3D, Cloud-UMI / UMIGen, LEGATO, ViTaMIn, ViTaMIn-B, Touch in the Wild, TacUMI, exUMI, TAMEn, FreeTacMan, ForceMimic, DexCap, DexUMI, RealDexUMI, DEXOP, AirExo, AirExo-2, DexWild, YUBI, DEX-Mouse, Exo-ViHa, OmniUMI, ActiveUMI, HoMMI, ManiWAV, XRZero-G0, UMI-FT, RoboPocket, DexViTac, DexEXO, ART-Glove, Koala, Grabette, and related commercial kits (DAS, Pika Sense, etc.).
+
+FlexiTac was named here until 2026-12-30. [PR #26](https://github.com/commissure-inc/Awesome-UMI/pull/26) removed it from the catalog on 2026-07-27 with the other sensor modules, which are outside the device scope.
 
 Added 2026-09-26: PolyUMI, SEED-UMI, iPhUMI, Aero UMI, TwinDEX, Omnibody Hand, FastUMI Pro, Orbbec UMI Finger / UMI Gripper, UME.
 
 Added 2026-09-28: KIWI.
 
 Added 2026-12-23: umi-101, MC-DexHand, Pixel-UMI.
+
+Added 2026-12-30 (P1 review): BifrostUMI, WT-UMI, FOMI, TacThru-UMI, N0-TacUMI, PanTact, EgoMI, OpenJaws, DexPort, Specialist, UMI-Live, Eucalyptus.
 
 ## Watchlist — not yet in the catalog (2026-09-26)
 
