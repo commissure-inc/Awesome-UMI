@@ -28,6 +28,8 @@ export type Product = {
   license?: string | null;
   key_innovation?: string;
   image_url?: string;
+  /** Which part of the image the 16:10 crop keeps, as a CSS object-position value such as "left". Defaults to the center. */
+  image_position?: string;
   notes?: string;
   specs?: ProductSpecs;
 };

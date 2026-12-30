@@ -4313,7 +4313,8 @@
     },
     {
       "id": "pantact",
-      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/pantact.jpg",
+      "image_url": "https://pantact.github.io/img/teaser.jpg",
+      "image_position": "left",
       "name": "PanTact",
       "full_name": "PanTact: Teaching Whole-Body Dexterity with a Wearable Contact Interface",
       "organization": [
@@ -4374,11 +4375,12 @@
           "Guanya Shi"
         ]
       },
-      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The grippers and head camera follow the catalogued HoMMI; the new hardware is the wearable contact patch, so this is filed as a wearable arm. No hardware files or license are published. The thumbnail is cropped from Figure 1 of arXiv:2610.12558 (CC BY 4.0), padded to the card shape, and downscaled."
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The grippers and head camera follow the catalogued HoMMI; the new hardware is the wearable contact patch, so this is filed as a wearable arm. No hardware files or license are published."
     },
     {
       "id": "egomi",
-      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/egomi.png",
+      "image_url": "https://egocentric-manipulation-interface.github.io/data/egomi_device.png",
+      "image_position": "left",
       "name": "EgoMI",
       "full_name": "EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations",
       "organization": [
@@ -4440,7 +4442,7 @@
           "Pieter Abbeel"
         ]
       },
-      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The operator holds real robot grippers rather than a passive replica. No gaze tracking: operators align a fixed reticle in the passthrough view with the target. No released files were found, so the stage is paper_only and license is null. The thumbnail is cropped from Figure 1 of arXiv:2511.00153 (CC BY 4.0) and padded to the card shape."
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The operator holds real robot grippers rather than a passive replica. No gaze tracking: operators align a fixed reticle in the passthrough view with the target. No released files were found, so the stage is paper_only and license is null."
     },
     {
       "id": "openjaws",
@@ -4507,7 +4509,8 @@
     },
     {
       "id": "dexport",
-      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/dexport.jpg",
+      "image_url": "https://raw.githubusercontent.com/amazon-far/dexport/6143c51704e57a423f8bd73500f762e0ebb32daf/images/fig1.jpg",
+      "image_position": "left",
       "name": "DexPort",
       "full_name": "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection",
       "organization": [
@@ -4577,7 +4580,7 @@
           "Haozhi Qi"
         ]
       },
-      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. A robot hand held by the operator, not a wearable, so it is filed with the handheld multi-finger devices. No robot arm is needed while collecting, but the Wuji hand is. The project page given in the paper (amberxie88.github.io/dexport) returned 404 on 2026-12-30, so it is not listed as a source. The thumbnail is cropped from images/fig1.jpg in amazon-far/dexport (Apache-2.0)."
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. A robot hand held by the operator, not a wearable, so it is filed with the handheld multi-finger devices. No robot arm is needed while collecting, but the Wuji hand is. The project page given in the paper (amberxie88.github.io/dexport) returned 404 on 2026-12-30, so it is not listed as a source. The thumbnail is the left panel of images/fig1.jpg in amazon-far/dexport, linked at a fixed commit."
     },
     {
       "id": "specialist",

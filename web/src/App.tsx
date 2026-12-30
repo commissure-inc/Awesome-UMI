@@ -168,6 +168,7 @@ function ProductImage({
       loading="lazy"
       decoding="async"
       referrerPolicy="strict-origin-when-cross-origin"
+      style={product.image_position ? { objectPosition: product.image_position } : undefined}
       onError={() => setFailed(true)}
     />
   );
