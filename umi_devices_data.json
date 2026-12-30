@@ -4168,7 +4168,8 @@
     },
     {
       "id": "tacthru_umi",
-      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/tacthru_umi.png",
+      "image_url": "https://arxiv.org/html/2512.09851v2/fig_hardware_v2_c.png",
+      "image_position": "bottom",
       "name": "TacThru-UMI",
       "full_name": "Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation",
       "organization": [
@@ -4244,7 +4245,7 @@
           "Yixin Zhu"
         ]
       },
-      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The paper's main contribution is the TacThru sensor; the entry covers the TacThru-UMI data collector built around it. The thumbnail is cropped and downscaled from assets/umi_asm.png in YuyangLee/TacThru (MIT). The repository README also lists authors from the State Key Lab of General Artificial Intelligence, PKU-Wuhan Institute for Artificial Intelligence, and the University of Cambridge."
+      "notes": "From the P1 list in docs/POTENTIAL_LIST.md. The paper's main contribution is the TacThru sensor; the entry covers the TacThru-UMI data collector built around it. The thumbnail is the lower part of Figure 1 of the paper, which shows the robot end-effector and the data collector. The repository README also lists authors from the State Key Lab of General Artificial Intelligence, PKU-Wuhan Institute for Artificial Intelligence, and the University of Cambridge."
     },
     {
       "id": "n0_tacumi",
