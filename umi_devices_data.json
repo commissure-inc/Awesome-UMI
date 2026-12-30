@@ -4801,6 +4801,90 @@
         ]
       },
       "notes": "From the P1 list in docs/POTENTIAL_LIST.md. A separate device from the catalogued Koala: Eucalyptus is a two-finger UMI redesign, and Koala is a multi-finger gripper. Finger forces come from two 3-axis load cells, recorded with the new value 3axis_force. No design files are published."
+    },
+    {
+      "id": "genrobot_das_dex_2",
+      "image_url": "https://www.genrobot.ai/api/static/s3_manager?path=images/products/dex2/hero/dex2-hero-01.webp",
+      "image_position": "right",
+      "name": "DAS Dex 2.0",
+      "full_name": "GenRobot DAS Dex 2.0",
+      "organization": [
+        "GenRobot AI"
+      ],
+      "country": "china",
+      "year_first": 2026,
+      "form_category": "wearable_hand",
+      "form_factor": "wearable_exoskeleton_hand",
+      "commercialization_stage": "full_stack_business",
+      "tactile_integration": "piezoresistive",
+      "force_torque_integration": "none",
+      "pose_tracking": "visual_inertial",
+      "license": "commercial_closed",
+      "status": "active",
+      "confidence": "medium",
+      "last_verified_at": "2026-12-30",
+      "key_innovation": "Data glove with a 60 g side-mounted exoskeleton of 21 magnetic joint encoders and a 0.3 mm piezoresistive e-skin (980 tactile points per hand, 0.1 N minimum force); 150 g without the wrist camera",
+      "sources": [
+        {
+          "type": "product_page",
+          "url": "https://www.genrobot.ai/products/dex2",
+          "retrieved_at": "2026-12-30",
+          "title": "DAS Dex 2.0 product page"
+        },
+        {
+          "type": "product_page",
+          "url": "https://www.genrobot.ai/products/wristcam",
+          "retrieved_at": "2026-12-30",
+          "title": "DAS WristCam product page"
+        },
+        {
+          "type": "product_page",
+          "url": "https://www.genrobot.ai/purchase",
+          "retrieved_at": "2026-12-30",
+          "title": "GenRobot store (Contact Sales only)"
+        },
+        {
+          "type": "press",
+          "url": "https://www.pingwest.com/a/319346",
+          "retrieved_at": "2026-12-30",
+          "title": "PingWest reprint of the 2026-11-07 DAS 2.0 announcement (Chinese)"
+        }
+      ],
+      "specs": {
+        "business_model": "full_stack_business",
+        "predecessor": "genrobot_das_dex",
+        "announced": "2026-11-07; shown at CoRL 2026 (Austin) from 2026-11-09 (press)",
+        "availability": "Listed as New in the official store with Contact Sales only; no price or ship date is published",
+        "dof": 21,
+        "weight_g": 150,
+        "weight_note": "150 g without the wrist camera, 320 g with it; the exoskeleton alone is 60 g",
+        "dimensions_mm": "210 × 135 × 45 (wrist camera excluded)",
+        "operating_time_min": 180,
+        "finger_joint_tracking": "magnetic_encoder",
+        "joint_sensing": "21 magnetic encoders (16 × 7 × 3 mm each, 0.2° accuracy) on a side-mounted exoskeleton; 1 mm fingertip positioning accuracy",
+        "tactile_sensor_details": "Piezoresistive thin-film e-skin, 0.3 mm thick; 980 points per hand; 1 mm spatial resolution; 0–20 N range; 0.1 N minimum force; ±10% FS accuracy; 100 Hz sampling",
+        "tactile_taxels": 980,
+        "tactile_min_force_n": 0.1,
+        "main_camera": "DAS WristCam (159 g alone): 1920×1280 at 30 fps, HFOV 166°, VFOV 120°, F2.0",
+        "imu": "Two 6-axis IMUs at 200 Hz (back of hand and wrist camera)",
+        "tracking_details": "The wrist camera outputs RGB, IMU, and a spatial localization trajectory; the Dex 2.0 page states millimeter-level trajectory reconstruction",
+        "synchronization": "1 ms head–hand sync with DAS Ego 2.0",
+        "companion_hardware": "DAS WristCam (wrist camera) and DAS Ego 2.0 (six-camera head-mounted unit), both separate products",
+        "modes": [
+          "ego_capture",
+          "teleoperation"
+        ],
+        "durability": "1 million+ press cycles, 100,000+ bending cycles (vendor claim)",
+        "communication": "Wi-Fi, Bluetooth, Type-C; 42 GB storage",
+        "data_modalities": [
+          "rgb_wrist",
+          "imu",
+          "tactile",
+          "finger_joints"
+        ],
+        "venue_first_public": "CoRL 2026"
+      },
+      "notes": "Second generation of the catalogued DAS Dex, entered separately because the hardware differs (21 joint encoders instead of 23 DoF, a new piezoresistive e-skin, 150 g instead of 210 g) and GenRobot lists both on its site. Specifications are the vendor's own, from the product pages. The announcement date, the CoRL showing, and the count of 16 tactile sensors per hand rest on press reprints of the company announcement only; the press describes Dex 2.0 as one of three DAS 2.0 configurations (Ego, Ego + WristCam, Ego + Dex). The head-mounted DAS Ego 2.0 is outside the catalog scope and has no entry."
     }
   ],
   "datasets": [
