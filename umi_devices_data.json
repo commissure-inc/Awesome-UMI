@@ -505,7 +505,7 @@
       "last_verified_at": "2026-06-13",
       "id": "vitamin_b",
       "country": "china",
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQogsufYJyz5jd6h95AxjRUG75OWYwJI5Tx3Q&s",
+      "image_url": "https://arxiv.org/html/2511.05858v2/data_collection_device.png",
       "year_first": 2025,
       "organization": [
         "Tsinghua University",
@@ -1048,7 +1048,8 @@
       "last_verified_at": "2026-06-05",
       "id": "realdexumi",
       "country": "china",
-      "image_url": "https://qiniu.mfdemo.cn/zhizaiwujie/2026/04/15/YXZgkoQ7FvRMl.webp",
+      "image_url": "https://beingbeyond.com/api/media/file/system_overview-2560.webp",
+      "image_position": "left",
       "force_torque_integration": "none",
       "year_first": 2026,
       "organization": [
@@ -3775,7 +3776,8 @@
     },
     {
       "id": "umi_101",
-      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/umi_101.png",
+      "image_url": "https://raw.githubusercontent.com/walterjansma/umi-101/bde84e3e7e0d45a8c7f69649a8cea1220bac4be5/docs/banner.png",
+      "image_position": "right",
       "name": "umi-101",
       "full_name": "umi-101: UMI-style data collection pipeline for the SO-101",
       "organization": [
@@ -3823,7 +3825,7 @@
         "robot_free_collection": true,
         "tested_on": "One arm, one camera, and one table, per the README"
       },
-      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The thumbnail is cropped and enlarged from docs/banner.png in walterjansma/umi-101 (Apache-2.0). The README does not state a country."
+      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The README does not state a country."
     },
     {
       "id": "mc_dexhand",
