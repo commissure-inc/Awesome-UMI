@@ -105,6 +105,7 @@ These papers reference UMI but are primarily **algorithms, control stacks, or da
 | [GiT (Grounded in Time)](https://kk-stephen.github.io/grounded-in-time/) | 2026 | [2610.04255](https://arxiv.org/abs/2610.04255) | Temporal-grounding dataset and benchmark incl. UMI-style bimanual demos; benchmark, not hardware |
 | [Data Pyramid](https://jasper-aaa.github.io/embodied-data-pyramid/) | 2026 | [2607.24744](https://arxiv.org/abs/2607.24744) | Survey with a UMI-data taxonomy and dataset table; useful source list, not hardware |
 | [FLoRe](https://louis-leee.github.io/FLoRe/) | 2026 | [2610.35862](https://arxiv.org/abs/2610.35862) | Force-reactive policy and hybrid-compliance whole-body controller. Collection reuses two UMI-style grippers (wrist 6-axis F/T, RealSense D405, Vive Tracker 3.0) plus torso and ankle trackers; no standalone device release. Amazon FAR |
+| [WT-UMI](https://wt-umi.github.io/WTUMI/) | 2026 | [2606.13232](https://arxiv.org/abs/2606.13232) | Removed from the catalog on 2026-12-30 after maintainer review: a tactile sensing suite (chest, forearms, palms) and planner for humanoid whole-body manipulation, not a UMI-style collection device |
 
 ## Already in catalog (for reference)
 
@@ -120,7 +121,7 @@ Added 2026-09-28: KIWI.
 
 Added 2026-12-23: umi-101, MC-DexHand, Pixel-UMI.
 
-Added 2026-12-30 (P1 review): BifrostUMI, WT-UMI, FOMI, TacThru-UMI, N0-TacUMI, PanTact, EgoMI, OpenJaws, DexPort, Specialist, UMI-Live, Eucalyptus.
+Added 2026-12-30 (P1 review): BifrostUMI, FOMI, TacThru-UMI, N0-TacUMI, PanTact, EgoMI, OpenJaws, DexPort, Specialist, UMI-Live, Eucalyptus.
 
 ## Watchlist — not yet in the catalog (2026-09-26)
 

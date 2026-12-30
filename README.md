@@ -5,7 +5,7 @@
 Universal Manipulation Interface (UMI) style devices let people record manipulation demonstrations without a robot in the loop — handheld grippers and hand or arm wearables — together with the datasets and standards that surround them. Every entry is compiled from public sources (papers, project pages, repositories, product pages) and can be filtered and compared on the [live catalog](https://commissure-inc.github.io/Awesome-UMI/).
 
 <!-- BEGIN SUMMARY -->
-**78** devices · **12** datasets
+**77** devices · **12** datasets
 <!-- END SUMMARY -->
 
 Entries are grouped by device form and ordered oldest first. Each line reads: name, one-line summary, then organization, first public year, and license.
@@ -111,7 +111,6 @@ Entries are grouped by device form and ordered oldest first. Each line reads: na
 - [Exo-ViHa](https://exo-viha2025.github.io/) - 3D-printed forearm exoskeleton with interchangeable dexterous hands; T265 pose, wrist camera, and motion-capture glove; passive haptic feedback via exoskeleton contact — Tsinghua University, 2025 ([paper](https://arxiv.org/abs/2503.01543)).
 - [PanTact](https://pantact.github.io/) - Snap-together FSR contact patches worn on the forearms and knees record where and when the body touches the scene, alongside bimanual UMI grippers and egocentric vision — Stanford University et al., 2026 ([paper](https://arxiv.org/abs/2610.12558)).
 - [UME](https://ume-exo.github.io/) - 7-DoF upper-limb exoskeleton that records joint configuration and torque and returns the robot's joint torque to the operator; about USD 1900 in parts — Ant Group et al., 2026 ([paper](https://arxiv.org/abs/2606.14218)).
-- [WT-UMI](https://wt-umi.github.io/WTUMI/) - Chest plate, forearm covers, and handheld GripTacs carry thin-film tactile arrays, and the same modules are worn by the demonstrator or mounted on the humanoid — Georgia Institute of Technology, 2026 ([paper](https://arxiv.org/abs/2606.13232), [code](https://github.com/wt-umi/WTUMI-Hardware)).
 
 ## Datasets
 
