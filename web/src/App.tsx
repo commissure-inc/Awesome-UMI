@@ -118,6 +118,14 @@ function datasetScale(row: Record<string, unknown>): string {
 
 const IMAGE_RETRY_DELAYS_MS = [1000, 3000, 8000];
 
+const HOSTED_IMAGE_PREFIX = "https://commissure-inc.github.io/Awesome-UMI/images/";
+
+/** Serves thumbnails hosted in web/public/images from the current build, so they load before a deploy. */
+function resolveImageUrl(url: string | undefined): string | undefined {
+  if (!url?.startsWith(HOSTED_IMAGE_PREFIX)) return url;
+  return `${import.meta.env.BASE_URL}images/${url.slice(HOSTED_IMAGE_PREFIX.length)}`;
+}
+
 function ProductImage({
   product,
   className,
@@ -129,7 +137,7 @@ function ProductImage({
 }) {
   const [failed, setFailed] = useState(false);
   const [retries, setRetries] = useState(0);
-  const url = product.image_url;
+  const url = resolveImageUrl(product.image_url);
 
   useEffect(() => {
     setFailed(false);
