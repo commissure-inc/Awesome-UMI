@@ -327,7 +327,8 @@
       "last_verified_at": "2026-06-05",
       "id": "cloud_umi",
       "country": "china",
-      "image_url": "https://arxiv.org/html/2511.09302v1/x2.png",
+      "image_url": "https://arxiv.org/html/2511.09302v1/Pipeline.png",
+      "image_position": "left",
       "year_first": 2025,
       "organization": [
         "Tsinghua University (Shenzhen International Graduate School)"
@@ -504,7 +505,7 @@
       "last_verified_at": "2026-06-13",
       "id": "vitamin_b",
       "country": "china",
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQogsufYJyz5jd6h95AxjRUG75OWYwJI5Tx3Q&s",
+      "image_url": "https://arxiv.org/html/2511.05858v2/data_collection_device.png",
       "year_first": 2025,
       "organization": [
         "Tsinghua University",
@@ -714,7 +715,8 @@
       "last_verified_at": "2026-06-05",
       "id": "tamen",
       "country": "china",
-      "image_url": "https://ik.imagekit.io/7rgtwup0y/3dmodel.jpg",
+      "image_url": "https://arxiv.org/html/2604.07335v1/datacollect.png",
+      "image_position": "left",
       "year_first": 2026,
       "organization": [
         "Fudan University",
@@ -867,7 +869,8 @@
       "last_verified_at": "2026-06-05",
       "id": "dexcap_stanford",
       "country": "us",
-      "image_url": "https://github.com/j96w/DexCap/raw/main/assets/overview.gif",
+      "image_url": "https://arxiv.org/html/2403.07788v2/sys_v6.png",
+      "image_position": "left",
       "year_first": 2024,
       "organization": [
         "Stanford University"
@@ -1045,7 +1048,8 @@
       "last_verified_at": "2026-06-05",
       "id": "realdexumi",
       "country": "china",
-      "image_url": "https://qiniu.mfdemo.cn/zhizaiwujie/2026/04/15/YXZgkoQ7FvRMl.webp",
+      "image_url": "https://beingbeyond.com/api/media/file/system_overview-2560.webp",
+      "image_position": "left",
       "force_torque_integration": "none",
       "year_first": 2026,
       "organization": [
@@ -1250,7 +1254,8 @@
       "last_verified_at": "2026-06-05",
       "id": "airexo_2",
       "country": "china",
-      "image_url": "https://airexo.tech/airexo2/static/images/airexo-2.jpg",
+      "image_url": "https://arxiv.org/html/2503.03081v3/hardware.png",
+      "image_position": "top",
       "year_first": 2025,
       "organization": [
         "Shanghai Jiao Tong University",
@@ -2140,7 +2145,8 @@
       "last_verified_at": "2026-06-13",
       "id": "activeumi",
       "country": "china",
-      "image_url": "https://activeumi.github.io/activeumi_static/images/collection_overview.png",
+      "image_url": "https://arxiv.org/html/2510.01607v1/system_structure.png",
+      "image_position": "75% center",
       "year_first": 2025,
       "organization": [
         "Shanghai University",
@@ -2187,7 +2193,8 @@
       "last_verified_at": "2026-06-13",
       "id": "hommi",
       "country": "us",
-      "image_url": "https://hommi-robot.github.io/images/embodiment_gap.png",
+      "image_url": "https://arxiv.org/html/2603.03243v2/pipeline-v4-raster.png",
+      "image_position": "left",
       "year_first": 2026,
       "organization": [
         "Stanford University",
@@ -2228,7 +2235,8 @@
       "last_verified_at": "2026-06-13",
       "id": "maniwav",
       "country": "us",
-      "image_url": "https://arxiv.org/html/2406.19464v2/x1.png",
+      "image_url": "https://arxiv.org/html/2406.19464v2/audio_hardware-v2.png",
+      "image_position": "left",
       "year_first": 2024,
       "organization": [
         "Stanford University",
@@ -2278,7 +2286,8 @@
       "last_verified_at": "2026-06-14",
       "id": "xrzero_g0",
       "country": "china",
-      "image_url": "https://x2robot.com/pages/x2go/assets/images/head.png",
+      "image_url": "https://arxiv.org/html/2604.13001v2/device.png",
+      "image_position": "left",
       "force_torque_integration": "none",
       "year_first": 2026,
       "organization": [
@@ -3348,7 +3357,7 @@
     },
     {
       "id": "omnibody_hand",
-      "image_url": "https://rewardai.com/blog/OM-1/videos/pick-and-toss.jpg",
+      "image_url": "https://www.rewardai.com/blog/OM-1/videos/cross-embodiment.jpg",
       "name": "Omnibody Hand",
       "full_name": "Reward AI Omnibody Hand",
       "organization": [
@@ -3488,7 +3497,8 @@
     },
     {
       "id": "ume",
-      "image_url": "https://arxiv.org/html/2606.14218v1/x1.png",
+      "image_url": "https://arxiv.org/html/2606.14218v1/range_of_motion.png",
+      "image_position": "left",
       "name": "UME",
       "full_name": "Universal Manipulation Exoskeleton",
       "organization": [
@@ -3766,7 +3776,8 @@
     },
     {
       "id": "umi_101",
-      "image_url": "https://commissure-inc.github.io/Awesome-UMI/images/umi_101.png",
+      "image_url": "https://raw.githubusercontent.com/walterjansma/umi-101/bde84e3e7e0d45a8c7f69649a8cea1220bac4be5/docs/banner.png",
+      "image_position": "right",
       "name": "umi-101",
       "full_name": "umi-101: UMI-style data collection pipeline for the SO-101",
       "organization": [
@@ -3814,7 +3825,7 @@
         "robot_free_collection": true,
         "tested_on": "One arm, one camera, and one table, per the README"
       },
-      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The thumbnail is cropped and enlarged from docs/banner.png in walterjansma/umi-101 (Apache-2.0). The README does not state a country."
+      "notes": "Submitted via issue #44. The SO-101 gripper closes with a single hinged jaw, so this is filed with the other non-parallel handheld grippers. The collector reuses existing SO-101 hardware, so the release is mainly the software pipeline. An SO-101 is needed for the gripper and for deployment, not while recording. The README does not state a country."
     },
     {
       "id": "mc_dexhand",
